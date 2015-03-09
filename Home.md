@@ -48,6 +48,7 @@ source('~/R/coverage.R')
 ```R
 devtools::build() # build package
 devtools::test() # execute unit test
+devtools::check() # verify if package respect rules
 devtools::use_vignette(name)
 lint(file = ".", style = lint.style, recurse = TRUE, text = NULL) # verify style
 ```
