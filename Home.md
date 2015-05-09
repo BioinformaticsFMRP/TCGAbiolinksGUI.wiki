@@ -36,7 +36,11 @@ install.packages("downloader")
 install.packages("XML")
 devtools::install_github("rstudio/shinydashboard")
 devtools::install_github("rstudio/DT")
-
+source("http://bioconductor.org/biocLite.R")
+biocLite("GenomicRanges")
+biocLite("biomaRt")
+biocLite("rols")
+biocLite("BiocCheck")
 ```
 
 ## Executing coverage script test
