@@ -34,6 +34,7 @@ install.packages("lint")
 install.packages("reutils")
 install.packages("downloader")
 install.packages("XML")
+install.packages(c("GGally","GenomicRanges","parallel")
 devtools::install_github("rstudio/shinydashboard")
 devtools::install_github("rstudio/DT")
 source("http://bioconductor.org/biocLite.R")
@@ -41,6 +42,8 @@ biocLite("GenomicRanges")
 biocLite("biomaRt")
 biocLite("rols")
 biocLite("BiocCheck")
+biocLite("IRanges")
+
 ```
 
 ## Executing coverage script test
